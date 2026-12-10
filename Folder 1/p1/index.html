@@ -1,0 +1,98 @@
+<!DOCTYPE html
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width= , initial-scale=1.0">
+  <title>Perfume</title>
+  <style>
+    body{
+      background-color:pink;
+      /*overflow-x:auto;
+      overflow-y:auto;*/
+    }
+    #mc{
+      position:relative;
+      left:365px;
+      top:160px; 
+      height:380px;
+      width: 550px;
+      background-color:#FFFFFF;
+      display: flex;
+    }
+    #sc1{
+      height: 100%;
+      width: 50%;
+      
+    }
+    #image1{
+      height: 100%;
+      width: 100%;
+    }
+    #sc2{
+      height: 100%;
+      width: 50%;
+      padding:0px 0px 0px 20px;
+  
+    }
+    #uh1{
+      font-weight:350;
+      letter-spacing:5px;
+      line-height:1.0;
+    }
+    #uh2{
+      font-weight:700;
+      line-height:1.0;
+    }
+    .pricecontainer{
+      display:flex;
+      align-items: center;
+      gap: 5px;
+      line-height:30px;
+      margin-bottom: 20px;
+    }
+    #newprice{
+      color: green;
+      font-size:30px;
+      font-weight: 800;
+    }
+    #originalprice{
+      font-size:small;
+      text-decoration:line-through;
+    }
+    #pb{
+      background-color: green;
+      color:white;
+      padding:15px 75px;
+      border:none;
+      border-radius: 5px;
+      cursor:pointer;
+    
+    }
+    #pb:hover{
+      background-color: yellowgreen;
+    }
+    #pb:active{
+      background-color:grey;
+    }
+  </style>
+</head>
+<body>
+  <div id="mc">
+    <div id="sc1">
+      <image src="image2.jpg" alt="Perfume image" id="image1"></image>
+    </div>
+    <div id="sc2">
+      <heder>
+        <h6 id="uh1">PERFUME</h6>
+        <h2 id="uh2">Gabrielle<br>Essence Eau<br>De Parfum</h2>
+      </heder>
+      <p>A floral,solar and voluptuous<br>interpertation composed by<br>Oliver Polge,Perfume-creator<br>for the house CHANEL.</p>
+      <footer>
+        <div class="pricecontainer"><span id="newprice">$149.99&nbsp&nbsp</span>
+        <span id="originalprice">$169.99</span></div>
+        <button id="pb">Add to cart</button>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url("../fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins-Bold";
+  src: url("../fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url("../fonts/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;}
+  
+*{
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  font-family: "Poppins-Regular";
+}
+body{
+  background-image:url('../img/bg-intro-desktop.png');
+  background-color: rgb(235, 64, 92);
+  color: white;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#login-page{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 100vh;
+  justify-items: center;
+  align-items: center;
+  }
+#intro{
+  padding: 0px clamp(30px,4vw,80px);
+
+  
+}
+#intro-head{
+  margin-bottom: 20px;
+  padding-right:clamp(20px,20vw,500px) ;
+  font-family: "Poppins-Bold";
+  line-height: 1;
+  
+  
+}

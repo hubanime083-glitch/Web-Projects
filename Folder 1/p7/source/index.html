@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Persistent Header -->
+    <header class="app-header">
+      <div class="brand">
+        <img src="../image/logo-large.svg" alt="Logo"  class="brand-logo">
+
+      </div>
+
+      <div class="personal-best">
+        <img src="../image/icon-personal-best.svg" alt="Trophy" class="trophy-icon">
+        <span>Personal best: <strong id="personal-best-wpm">0 WPM</strong></span>
+      </div>
+    </header>
+
+    <main class="app-main">
+      
+      <!-- VIEW 1: Typing Test Interface -->
+      <section id="test-view" class="view-section">
+        
+        <!-- Stats & Controls Bar -->
+        <div class="top-bar">
+          <div class="live-stats">
+            <div class="stat-item">
+              <span class="stat-label">WPM:</span>
+              <strong id="live-wpm" class="stat-value">0</strong>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Accuracy:</span>
+              <strong id="live-accuracy" class="stat-value">100%</strong>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Time:</span>
+              <strong id="live-time" class="stat-value">60s</strong>
+            </div>
+          </div>
+
+          <div class="test-controls">
+            <div class="control-group">
+              <span class="control-label">Difficulty:</span>
+              <div class="button-group" id="difficulty-controls">
+                <button type="button" class="btn-toggle active" data-difficulty="easy">Easy</button>
+                <button type="button" class="btn-toggle" data-difficulty="medium">Medium</button>
+                <button type="button" class="btn-toggle" data-difficulty="hard">Hard</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">Mode:</span>
+              <div class="button-group" id="mode-controls">
+                <button type="button" class="btn-toggle active" data-mode="timed">Timed (60s)</button>
+                <button type="button" class="btn-toggle" data-mode="passage">Passage</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typing Container -->
+        <div class="typing-wrapper" id="typing-wrapper">
+          
+          <!-- Start Overlay (Visible before test starts) -->
+          <div id="start-overlay" class="start-overlay">
+            <button type="button" id="start-btn" class="btn-primary">Start Typing Test</button>
+            <p class="overlay-subtext">Or click the text and start typing</p>
+          </div>
+
+          <!-- Hidden input to capture user keystrokes easily via JS -->
+
+
+          <!-- Passage Display (Blurred when .is-blurred class is present) -->
+          <!-- In JS, you can replace this text by wrapping each character in a <span> -->
+          <div id="passage-display" class="passage-display is-blurred">
+          </div>
+        </div>
+        <!-- Bottom Action Bar (Visible during active typing test) -->
+        <div id="test-footer" class="test-footer hidden">
+          <button type="button" id="restart-btn" class="btn-secondary">
+            Restart Test
+            <img src="../image/icon-restart.svg" alt="">
+          </button>
+        </div>
+
+      </section>
+
+      <!-- VIEW 2: Results Screen (Hidden by default using .hidden) -->
+      <section id="results-view" class="view-section results-section hidden">
+        
+        <div class="results-header">
+          <!-- Swap out icon in JS based on baseline, normal, or new personal best -->
+          <div id="results-icon-wrapper" class="results-icon-wrapper">
+            <img id="results-icon" src="../image/icon-completed.svg" alt="Result Status">
+          </div>
+          <h2 id="results-title">Baseline Established!</h2>
+          <p id="results-subtitle">You've set the bar. Now the real challenge begins—time to beat it.</p>
+        </div>
+
+        <div class="results-cards">
+          <div class="result-card">
+            <span class="card-label">WPM:</span>
+            <strong id="final-wpm" class="card-value">85</strong>
+          </div>
+          <div class="result-card">
+            <span class="card-label">Accuracy:</span>
+            <strong id="final-accuracy" class="card-value">90%</strong>
+          </div>
+          <div class="result-card">
+            <span class="card-label">Characters</span>
+            <strong class="card-value">
+              <span id="final-correct-chars">120</span>/<span id="final-incorrect-chars">5</span>
+            </strong>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button type="button" id="play-again-btn" class="btn-primary">
+            <span id="play-again-text">Beat This Score</span>
+            <img src="../image/icon-restart.svg" alt="">
+          </button>
+        </div>
+
+        <!-- Container for Confetti Animation (Triggered on High Score Smashed) -->
+        <div id="confetti-container" class="confetti-container hidden"></div>
+
+      </section>
+
+    </main>
+  </div>
+
+
+</body>
+</html> 
