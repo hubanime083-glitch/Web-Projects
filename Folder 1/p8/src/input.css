@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @font-face {
   font-family: "DMSans-Medium";
-  src: url("../fonts/DMSans-MediumItalic.ttf") format("truetype");
+  src: url("../fonts/DMSans-Medium.ttf") format("truetype");
   font-weight: 500;
   font-style: normal;
 }
