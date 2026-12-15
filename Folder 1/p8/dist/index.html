@@ -7,25 +7,27 @@
     <title>Bento Grid</title>
   </head>
 
-  <body class="min-h-dvh grid place-items-center p-6 bg-[hsl(220,14%,96%)]">
+  <body
+    class="min-h-dvh grid place-items-center p-6 bg-[hsl(220,14%,96%)] max-md:py-5 max-md:px-2.5"
+  >
     <!--main container-->
-    <div
-      class="m-auto w-full max-w-280 grid grid-cols-[1fr_3fr] gap-[clamp(16px,2vw,28px)] font-medium"
+    <main
+      class="m-auto w-full max-w-280 grid grid-cols-[1fr_3fr] gap-[clamp(16px,2vw,28px)] font-medium max-md:flex max-md:flex-col max-md:max-w-md"
     >
       <!--all six boxes on the right(for PC)-->
       <div
-        class="col-start-2 row-start-1 grid grid-cols-3 grid-rows-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)] gap-[clamp(10px,2vw,24px)] rounded-lg"
+        class="col-start-2 row-start-1 grid grid-cols-3 grid-rows-[minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1fr)] gap-[clamp(10px,2vw,24px)] rounded-lg max-md:flex max-md:flex-col"
       >
         <!--Social media box-->
-        <div
-          class="bg-[hsl(256,67%,59%)] col-span-2 rounded-md flex flex-col justify-center items-center px-6"
+        <article
+          class="bg-[hsl(256,67%,59%)] col-span-2 rounded-md flex flex-col justify-center items-center px-6 max-md:py-7"
         >
-          <p
+          <h1
             class="text-hero leading-none tracking-tighter mb-3.5 text-center text-white"
           >
             Social Media <span class="text-[hsl(39,100%,71%)]">10x</span>
             <span class="font-mediumitalic">Faster</span> with AI
-          </p>
+          </h1>
           <img
             src="../img/illustration-five-stars.webp"
             alt="illustration-five-stars"
@@ -34,109 +36,120 @@
           <p class="text-white text-center font-regular text-comments">
             Over 4,000 5-star reviews
           </p>
-        </div>
+        </article>
         <!--Schedule-->
-        <div class="row-span-2 bg-[hsl(254,88%,90%)] rounded-md flex flex-col justify-center pl-5 gap-6 overflow-hidden">
-          <p
-            class="text-cardhs leading-none tracking-tighter pr-card "
+        <article
+          class="row-span-2 bg-[hsl(254,88%,90%)] rounded-md flex flex-col justify-center pl-5 gap-6 overflow-hidden max-md:items-center max-md:p-0 max-md:gap-4 max-md:py-5"
+        >
+          <h2
+            class="text-cardhs leading-none tracking-tighter pr-card max-md:text-center max-md:px-1"
           >
-          Schedule to social media.
-          </p>
+            Schedule to social media.
+          </h2>
           <img
             src="../img/illustration-schedule-posts.webp"
-            alt="illustration-five-stars"
-            class="block max-w-none h-auto shrink-0 w-[156%]"
+            alt="illustration-schedule-posts"
+            class="block max-w-none h-auto shrink-0 w-[156%] max-md:w-[92%]"
           />
-          <p class="font-regular text-comments pr-9 leading-none tracking-tighter">
-            Optimize post timings to publish content at the perfect time for your audience. 
+          <p
+            class="font-regular text-comments pr-9 leading-none tracking-tighter max-md:px-8 max-md:text-center"
+          >
+            Optimize post timings to publish content at the perfect time for
+            your audience.
           </p>
-        </div>
+        </article>
         <!--Manage multiple account box-->
-        <div
-          class="bg-[hsl(0,0%,100%)] rounded-md flex flex-col justify-between py-4 pl-4 overflow-hidden"
+        <article
+          class="bg-[hsl(0,0%,100%)] rounded-md flex flex-col justify-between py-4 pl-4 overflow-hidden max-md:px-3 max-md:py-5 max-md:gap-4"
         >
           <img
             src="../img/illustration-multiple-platforms.webp"
             alt="illustration-multiple-platforms"
-            class="block max-w-none h-auto shrink-0 w-[135%]"
+            class="block max-w-none h-auto shrink-0 w-[135%] max-md:w-full"
           />
-          <p class="text-cardhs tracking-tighter pr-card leading-none">
+          <h2 class="text-cardhs tracking-tighter pr-card leading-none">
             Manage multiple accounts and platforms.
-          </p>
-        </div>
+          </h2>
+        </article>
         <!--Consistent posting-->
-        <div
-          class="bg-[hsl(39,100%,71%)] rounded-md flex flex-col pt-4 gap-5 overflow-hidden"
+        <article
+          class="bg-[hsl(39,100%,71%)] rounded-md flex flex-col pt-4 gap-5 overflow-hidden max-md:pl-3"
         >
-          <p class="text-cardhs tracking-tighter pr-card pl-4 leading-none">
+          <h2
+            class="text-cardhs tracking-tighter pr-card pl-4 leading-none max-md:pr-7 max-md:pl-0"
+          >
             Maintain a consistent posting schedule.
-          </p>
+          </h2>
           <img
             src="../img/illustration-consistent-schedule.webp"
             alt="illustration-consistent-schedule"
-            class="block w-5/6 self-center -mb-25"
+            class="block w-5/6 self-center -mb-25 max-md:-mb-10 max-md:w-4/6 max-md:self-auto"
           />
-        </div>
+        </article>
         <!--Growth-->
-        <div
-          class="bg-[hsl(0,0%,100%)] rounded-md flex flex-col py-5 pl-5 justify-between"
+        <article
+          class="bg-[hsl(0,0%,100%)] rounded-md flex flex-col py-5 pl-5 justify-between max-md:gap-4"
         >
-          <h1 class="text-hero leading-none tracking-tighter">>56%</h1>
+          <p class="text-hero leading-none tracking-tighter">>56%</p>
           <p class="text-comments tracking-tighter pr-5 leading-none">
             faster audience growth
           </p>
           <img
             src="../img/illustration-audience-growth.webp"
             alt="illustration-audience-growth"
-            class="block w-4/5"
+            class="block w-4/5 max-md:w-1/2"
           />
-        </div>
+        </article>
         <!--Follower growth-->
-        <div
-          class="col-span-2 bg-[hsl(256,67%,59%)] rounded-md flex p-5 items-center justify-between"
+        <article
+          class="col-span-2 bg-[hsl(256,67%,59%)] rounded-md flex p-5 items-center justify-between max-md:flex-col max-md:gap-5 max-md:p-3"
         >
           <img
             src="../img/illustration-grow-followers.webp"
             alt="illustration-grow-followers"
-            class="block w-6/12"
+            class="block w-1/2 max-md:w-4/6"
           />
-          <p class="text-cardh tracking-tighter text-white leading-none">
+          <h2
+            class="text-cardh tracking-tighter text-white leading-none max-md:text-center max-md:px-9"
+          >
             Grow followers with non-stop content.
-          </p>
-        </div>
+      </h2>
+        </article>
       </div>
       <!--Two boxes on the left(for PC)-->
       <div
-        class="h-full col-start-1 row-start-1 flex flex-col gap-[clamp(10px,2vw,24px)]">
+        class="h-full col-start-1 row-start-1 flex flex-col gap-[clamp(10px,2vw,24px)]"
+      >
         <!--Create Schedule-->
-        <div
+        <article
           class="flex-1 flex flex-col bg-[hsl(31,66%,93%)] min-w-0 rounded-md p-5 gap-4 justify-center"
         >
-          <p class="text-cardh leading-none tracking-tighter pr-5">
+          <h2 class="text-cardh leading-none tracking-tighter pr-5 max-md:pr-3">
             Create and schedule content
             <span class="text-[hsl(256,67%,59%)] font-mediumitalic"
               >quicker.</span
             >
-          </p>
+          </h2>
           <img
             src="../img/illustration-create-post.webp"
             alt="Create post pic"
+            class="max-md:w-3/5"
           />
-        </div>
+        </article>
         <!--Ai content-->
-        <div
-          class="flex-1 flex flex-col min-w-0 bg-[hsl(39,100%,71%)] p-5 pr-0 gap-6 justify-between rounded-md items-center"
+        <article
+          class="flex-1 flex flex-col min-w-0 bg-[hsl(39,100%,71%)] p-5 pr-0 gap-6 justify-between rounded-md items-center max-md:items-start max-md:justify-center"
         >
-          <p class="text-cardh leading-none tracking-tighter pr-card">
+          <h2 class="text-cardh leading-none tracking-tighter pr-card">
             Write your content using AI.
-          </p>
+          </h2>
           <img
             src="../img/illustration-ai-content.webp"
             alt="illustration-ai-content"
-            class="pr-1"
+            class="pr-1 max-md:w-3/5"
           />
-        </div>
+        </article>
       </div>
-    </div>
+    </main>
   </body>
 </html>
